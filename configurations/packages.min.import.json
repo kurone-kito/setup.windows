@@ -22,7 +22,7 @@
         { "PackageIdentifier": "GnuPG.GnuPG" },
         { "PackageIdentifier": "ShiningLight.OpenSSL.Dev" },
         { "PackageIdentifier": "sharkdp.bat" },
-        { "PackageIdentifier": "eza-community.eza" }
+        { "PackageIdentifier": "eza-community.eza" },
         { "PackageIdentifier": "sharkdp.fd" },
         { "PackageIdentifier": "junegunn.fzf" },
         { "PackageIdentifier": "BurntSushi.ripgrep.MSVC" },
