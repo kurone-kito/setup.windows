@@ -20,6 +20,7 @@
         { "PackageIdentifier": "7zip.7zip" },
         { "PackageIdentifier": "GnuWin32.File" },
         { "PackageIdentifier": "GnuPG.GnuPG" },
+        { "PackageIdentifier": "ShiningLight.OpenSSL.Dev" },
         { "PackageIdentifier": "sharkdp.bat" },
         { "PackageIdentifier": "eza-community.eza" },
         { "PackageIdentifier": "sharkdp.fd" },

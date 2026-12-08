@@ -62,6 +62,7 @@
         { "PackageIdentifier": "GitHub.GitLFS" },
         { "PackageIdentifier": "Slik.Subversion" },
         { "PackageIdentifier": "GnuPG.GnuPG" },
+        { "PackageIdentifier": "ShiningLight.OpenSSL.Dev" },
         { "PackageIdentifier": "Fastfetch-cli.Fastfetch" },
         { "PackageIdentifier": "Gyan.FFmpeg" },
         { "PackageIdentifier": "ImageMagick.ImageMagick" },

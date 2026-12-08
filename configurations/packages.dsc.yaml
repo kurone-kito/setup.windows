@@ -680,6 +680,14 @@ properties:
         id: GnuPG.GnuPG
         source: winget
 
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      id: pkg.openssl
+      directives:
+        description: OpenSSL
+      settings:
+        id: ShiningLight.OpenSSL.Dev
+        source: winget
+
     # ================================================================
     # CLI — Benchmark
     # ================================================================
